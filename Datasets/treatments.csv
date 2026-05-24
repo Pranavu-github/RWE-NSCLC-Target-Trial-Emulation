@@ -1,0 +1,651 @@
+patient_id,drug_name,regimen,start_date,end_date,route,intent
+P0001,Docetaxel,Chemo,2018-06-22,2019-02-01,IV,Systemic
+P0002,Pembrolizumab,IO Mono,2018-06-04,2018-12-07,IV,Systemic
+P0003,Pembrolizumab,IO Mono,2017-12-18,2018-05-25,IV,Systemic
+P0003,Docetaxel,Chemo,2018-06-30,2018-12-03,IV,Systemic
+P0004,Docetaxel,Chemo,2019-10-24,2020-04-10,IV,Systemic
+P0005,Pembrolizumab,IO Mono,2020-01-31,2020-08-26,IV,Systemic
+P0006,Docetaxel,Chemo,2019-08-31,2020-05-03,IV,Systemic
+P0007,Pembrolizumab,IO Mono,2020-04-22,2020-10-15,IV,Systemic
+P0008,Pembrolizumab,IO Mono,2020-01-27,2020-07-31,IV,Systemic
+P0009,Pembrolizumab,IO Mono,2019-08-29,2020-04-25,IV,Systemic
+P0010,Docetaxel,Chemo,2018-10-10,2019-03-06,IV,Systemic
+P0011,Pembrolizumab,IO Mono,2019-03-26,2019-09-13,IV,Systemic
+P0012,Docetaxel,Chemo,2019-01-08,2019-07-21,IV,Systemic
+P0012,Pembrolizumab,IO Mono,2019-08-17,2019-12-06,IV,Systemic
+P0013,Pembrolizumab,IO Mono,2017-09-10,2017-12-14,IV,Systemic
+P0013,Docetaxel,Chemo,2018-01-03,2018-06-01,IV,Systemic
+P0014,Pembrolizumab,IO Mono,2017-07-20,2018-03-24,IV,Systemic
+P0015,Pembrolizumab,IO Mono,2019-05-17,2019-12-18,IV,Systemic
+P0015,Docetaxel,Chemo,2020-01-01,2020-05-13,IV,Systemic
+P0016,Pembrolizumab,IO Mono,2019-06-24,2020-01-14,IV,Systemic
+P0016,Docetaxel,Chemo,2020-02-06,2020-05-26,IV,Systemic
+P0017,Docetaxel,Chemo,2018-09-08,2019-01-31,IV,Systemic
+P0018,Pembrolizumab,IO Mono,2018-12-22,2019-04-22,IV,Systemic
+P0018,Docetaxel,Chemo,2019-06-01,2019-08-27,IV,Systemic
+P0019,Docetaxel,Chemo,2019-01-29,2019-07-01,IV,Systemic
+P0020,Docetaxel,Chemo,2017-11-21,2018-06-28,IV,Systemic
+P0021,Docetaxel,Chemo,2018-12-02,2019-03-14,IV,Systemic
+P0022,Pembrolizumab,IO Mono,2017-05-27,2017-09-15,IV,Systemic
+P0022,Docetaxel,Chemo,2017-10-24,2018-03-29,IV,Systemic
+P0023,Docetaxel,Chemo,2019-02-25,2019-08-07,IV,Systemic
+P0024,Pembrolizumab,IO Mono,2018-09-10,2019-06-02,IV,Systemic
+P0024,Docetaxel,Chemo,2019-06-21,2019-09-29,IV,Systemic
+P0025,Pembrolizumab,IO Mono,2017-08-21,2018-05-10,IV,Systemic
+P0026,Pembrolizumab,IO Mono,2019-01-17,2019-08-04,IV,Systemic
+P0026,Docetaxel,Chemo,2019-09-03,2020-01-28,IV,Systemic
+P0027,Docetaxel,Chemo,2019-08-27,2020-01-20,IV,Systemic
+P0028,Pembrolizumab,IO Mono,2017-09-16,2018-04-30,IV,Systemic
+P0028,Docetaxel,Chemo,2018-05-30,2018-11-22,IV,Systemic
+P0029,Pembrolizumab,IO Mono,2019-08-11,2019-12-28,IV,Systemic
+P0030,Pembrolizumab,IO Mono,2017-07-29,2018-04-12,IV,Systemic
+P0031,Pembrolizumab,IO Mono,2017-09-14,2018-03-07,IV,Systemic
+P0032,Pembrolizumab,IO Mono,2017-07-27,2018-03-30,IV,Systemic
+P0033,Pembrolizumab,IO Mono,2019-11-28,2020-06-13,IV,Systemic
+P0034,Docetaxel,Chemo,2017-04-23,2017-09-01,IV,Systemic
+P0034,Pembrolizumab,IO Mono,2017-09-19,2018-01-01,IV,Systemic
+P0035,Docetaxel,Chemo,2020-06-12,2020-11-30,IV,Systemic
+P0035,Pembrolizumab,IO Mono,2020-12-27,2021-04-14,IV,Systemic
+P0036,Pembrolizumab,IO Mono,2019-12-21,2020-08-23,IV,Systemic
+P0036,Docetaxel,Chemo,2020-09-23,2020-12-11,IV,Systemic
+P0037,Pembrolizumab,IO Mono,2018-12-21,2019-07-18,IV,Systemic
+P0038,Docetaxel,Chemo,2018-04-18,2018-10-31,IV,Systemic
+P0038,Pembrolizumab,IO Mono,2018-11-26,2019-04-13,IV,Systemic
+P0039,Docetaxel,Chemo,2017-07-29,2018-03-30,IV,Systemic
+P0040,Docetaxel,Chemo,2019-01-03,2019-04-21,IV,Systemic
+P0040,Pembrolizumab,IO Mono,2019-05-30,2019-10-25,IV,Systemic
+P0041,Docetaxel,Chemo,2019-06-09,2020-02-07,IV,Systemic
+P0042,Pembrolizumab,IO Mono,2017-08-19,2018-02-06,IV,Systemic
+P0043,Pembrolizumab,IO Mono,2019-02-17,2019-09-25,IV,Systemic
+P0043,Docetaxel,Chemo,2019-10-18,2020-01-04,IV,Systemic
+P0044,Pembrolizumab,IO Mono,2018-04-26,2018-08-10,IV,Systemic
+P0044,Docetaxel,Chemo,2018-09-04,2018-12-21,IV,Systemic
+P0045,Pembrolizumab,IO Mono,2019-08-14,2020-01-13,IV,Systemic
+P0046,Pembrolizumab,IO Mono,2018-09-13,2019-01-29,IV,Systemic
+P0047,Docetaxel,Chemo,2019-12-29,2020-07-04,IV,Systemic
+P0048,Pembrolizumab,IO Mono,2019-09-15,2020-03-22,IV,Systemic
+P0049,Pembrolizumab,IO Mono,2019-12-05,2020-03-10,IV,Systemic
+P0050,Pembrolizumab,IO Mono,2019-04-19,2019-12-16,IV,Systemic
+P0051,Pembrolizumab,IO Mono,2019-01-23,2019-06-23,IV,Systemic
+P0052,Docetaxel,Chemo,2017-09-04,2018-03-30,IV,Systemic
+P0053,Pembrolizumab,IO Mono,2020-05-02,2021-01-03,IV,Systemic
+P0053,Docetaxel,Chemo,2021-01-22,2021-04-07,IV,Systemic
+P0054,Pembrolizumab,IO Mono,2019-10-03,2020-05-27,IV,Systemic
+P0055,Docetaxel,Chemo,2019-05-18,2019-09-27,IV,Systemic
+P0055,Pembrolizumab,IO Mono,2019-10-24,2020-03-02,IV,Systemic
+P0056,Pembrolizumab,IO Mono,2019-05-27,2020-02-01,IV,Systemic
+P0057,Docetaxel,Chemo,2017-08-25,2018-01-06,IV,Systemic
+P0058,Docetaxel,Chemo,2017-11-13,2018-04-19,IV,Systemic
+P0059,Docetaxel,Chemo,2017-04-28,2017-07-28,IV,Systemic
+P0060,Docetaxel,Chemo,2019-01-31,2019-05-30,IV,Systemic
+P0061,Docetaxel,Chemo,2017-08-30,2018-05-07,IV,Systemic
+P0062,Pembrolizumab,IO Mono,2019-07-24,2020-02-24,IV,Systemic
+P0062,Docetaxel,Chemo,2020-04-03,2020-06-22,IV,Systemic
+P0063,Docetaxel,Chemo,2019-07-09,2020-03-10,IV,Systemic
+P0064,Pembrolizumab,IO Mono,2017-08-11,2018-04-25,IV,Systemic
+P0064,Docetaxel,Chemo,2018-05-17,2018-10-10,IV,Systemic
+P0065,Pembrolizumab,IO Mono,2017-07-21,2018-01-05,IV,Systemic
+P0065,Docetaxel,Chemo,2018-02-04,2018-05-22,IV,Systemic
+P0066,Pembrolizumab,IO Mono,2019-04-16,2019-11-15,IV,Systemic
+P0067,Pembrolizumab,IO Mono,2019-02-02,2019-05-22,IV,Systemic
+P0068,Pembrolizumab,IO Mono,2019-06-21,2020-01-27,IV,Systemic
+P0069,Docetaxel,Chemo,2018-05-29,2018-10-05,IV,Systemic
+P0070,Docetaxel,Chemo,2017-07-30,2018-02-04,IV,Systemic
+P0071,Pembrolizumab,IO Mono,2019-03-13,2019-09-01,IV,Systemic
+P0072,Pembrolizumab,IO Mono,2019-10-12,2020-05-22,IV,Systemic
+P0073,Pembrolizumab,IO Mono,2018-05-31,2018-12-06,IV,Systemic
+P0073,Docetaxel,Chemo,2018-12-31,2019-04-21,IV,Systemic
+P0074,Pembrolizumab,IO Mono,2018-10-31,2019-05-31,IV,Systemic
+P0075,Pembrolizumab,IO Mono,2018-01-06,2018-07-31,IV,Systemic
+P0075,Docetaxel,Chemo,2018-08-20,2019-01-22,IV,Systemic
+P0076,Pembrolizumab,IO Mono,2017-10-15,2018-03-01,IV,Systemic
+P0077,Docetaxel,Chemo,2017-08-26,2018-02-15,IV,Systemic
+P0078,Pembrolizumab,IO Mono,2019-06-24,2020-01-06,IV,Systemic
+P0079,Pembrolizumab,IO Mono,2018-01-21,2018-06-28,IV,Systemic
+P0080,Pembrolizumab,IO Mono,2020-03-03,2020-09-30,IV,Systemic
+P0081,Pembrolizumab,IO Mono,2017-08-31,2018-05-28,IV,Systemic
+P0082,Pembrolizumab,IO Mono,2019-10-06,2020-01-18,IV,Systemic
+P0082,Docetaxel,Chemo,2020-02-06,2020-04-22,IV,Systemic
+P0083,Pembrolizumab,IO Mono,2017-05-26,2018-01-24,IV,Systemic
+P0083,Docetaxel,Chemo,2018-02-27,2018-08-26,IV,Systemic
+P0084,Pembrolizumab,IO Mono,2017-03-24,2017-07-02,IV,Systemic
+P0085,Pembrolizumab,IO Mono,2020-03-18,2020-09-29,IV,Systemic
+P0086,Pembrolizumab,IO Mono,2017-09-01,2018-01-03,IV,Systemic
+P0086,Docetaxel,Chemo,2018-02-08,2018-04-22,IV,Systemic
+P0087,Docetaxel,Chemo,2017-11-03,2018-02-10,IV,Systemic
+P0088,Pembrolizumab,IO Mono,2017-10-29,2018-05-14,IV,Systemic
+P0089,Docetaxel,Chemo,2017-07-25,2017-11-01,IV,Systemic
+P0090,Docetaxel,Chemo,2019-07-24,2020-03-14,IV,Systemic
+P0091,Pembrolizumab,IO Mono,2018-11-29,2019-06-21,IV,Systemic
+P0092,Pembrolizumab,IO Mono,2018-04-13,2018-10-22,IV,Systemic
+P0093,Docetaxel,Chemo,2020-03-29,2020-11-14,IV,Systemic
+P0094,Pembrolizumab,IO Mono,2019-06-25,2019-12-16,IV,Systemic
+P0095,Docetaxel,Chemo,2019-12-16,2020-07-24,IV,Systemic
+P0096,Docetaxel,Chemo,2020-01-13,2020-04-30,IV,Systemic
+P0097,Docetaxel,Chemo,2018-03-06,2018-08-23,IV,Systemic
+P0098,Pembrolizumab,IO Mono,2017-06-13,2017-09-16,IV,Systemic
+P0098,Docetaxel,Chemo,2017-10-18,2017-12-27,IV,Systemic
+P0099,Pembrolizumab,IO Mono,2017-12-14,2018-07-18,IV,Systemic
+P0099,Docetaxel,Chemo,2018-08-02,2018-10-08,IV,Systemic
+P0100,Pembrolizumab,IO Mono,2018-05-01,2018-12-15,IV,Systemic
+P0101,Docetaxel,Chemo,2019-01-27,2019-08-16,IV,Systemic
+P0101,Pembrolizumab,IO Mono,2019-09-27,2020-03-10,IV,Systemic
+P0102,Docetaxel,Chemo,2018-03-21,2018-07-02,IV,Systemic
+P0103,Docetaxel,Chemo,2020-02-29,2020-08-22,IV,Systemic
+P0104,Pembrolizumab,IO Mono,2019-07-03,2019-11-19,IV,Systemic
+P0104,Docetaxel,Chemo,2019-12-22,2020-05-17,IV,Systemic
+P0105,Pembrolizumab,IO Mono,2018-06-30,2018-12-23,IV,Systemic
+P0106,Pembrolizumab,IO Mono,2018-08-23,2019-03-29,IV,Systemic
+P0107,Docetaxel,Chemo,2017-07-10,2017-11-14,IV,Systemic
+P0108,Docetaxel,Chemo,2019-09-19,2020-01-30,IV,Systemic
+P0109,Docetaxel,Chemo,2020-01-23,2020-08-21,IV,Systemic
+P0110,Pembrolizumab,IO Mono,2019-03-27,2019-08-01,IV,Systemic
+P0111,Docetaxel,Chemo,2018-04-28,2018-08-05,IV,Systemic
+P0112,Docetaxel,Chemo,2019-11-14,2020-07-09,IV,Systemic
+P0113,Pembrolizumab,IO Mono,2018-03-13,2018-09-03,IV,Systemic
+P0113,Docetaxel,Chemo,2018-09-23,2019-02-17,IV,Systemic
+P0114,Docetaxel,Chemo,2018-05-30,2018-09-29,IV,Systemic
+P0115,Docetaxel,Chemo,2018-05-04,2018-09-27,IV,Systemic
+P0116,Docetaxel,Chemo,2018-12-23,2019-05-09,IV,Systemic
+P0117,Docetaxel,Chemo,2017-07-10,2018-04-05,IV,Systemic
+P0117,Pembrolizumab,IO Mono,2018-04-28,2018-07-22,IV,Systemic
+P0118,Docetaxel,Chemo,2020-01-12,2020-05-05,IV,Systemic
+P0119,Pembrolizumab,IO Mono,2019-04-13,2020-01-07,IV,Systemic
+P0119,Docetaxel,Chemo,2020-02-12,2020-07-13,IV,Systemic
+P0120,Docetaxel,Chemo,2019-08-08,2019-12-06,IV,Systemic
+P0120,Pembrolizumab,IO Mono,2019-12-27,2020-03-28,IV,Systemic
+P0121,Pembrolizumab,IO Mono,2019-05-20,2019-08-19,IV,Systemic
+P0121,Docetaxel,Chemo,2019-09-02,2020-02-09,IV,Systemic
+P0122,Docetaxel,Chemo,2019-01-08,2019-06-30,IV,Systemic
+P0123,Pembrolizumab,IO Mono,2020-02-12,2020-09-02,IV,Systemic
+P0123,Docetaxel,Chemo,2020-10-03,2021-03-21,IV,Systemic
+P0124,Docetaxel,Chemo,2018-03-12,2018-09-05,IV,Systemic
+P0125,Docetaxel,Chemo,2019-12-16,2020-04-13,IV,Systemic
+P0125,Pembrolizumab,IO Mono,2020-05-06,2020-09-29,IV,Systemic
+P0126,Pembrolizumab,IO Mono,2020-02-01,2020-10-27,IV,Systemic
+P0127,Pembrolizumab,IO Mono,2018-04-12,2018-12-21,IV,Systemic
+P0128,Pembrolizumab,IO Mono,2019-04-10,2019-07-21,IV,Systemic
+P0129,Docetaxel,Chemo,2020-01-22,2020-06-27,IV,Systemic
+P0130,Pembrolizumab,IO Mono,2018-11-19,2019-05-21,IV,Systemic
+P0131,Pembrolizumab,IO Mono,2017-09-15,2018-01-05,IV,Systemic
+P0131,Docetaxel,Chemo,2018-02-03,2018-06-07,IV,Systemic
+P0132,Docetaxel,Chemo,2017-08-18,2018-04-04,IV,Systemic
+P0133,Docetaxel,Chemo,2019-10-03,2020-02-22,IV,Systemic
+P0134,Pembrolizumab,IO Mono,2020-02-08,2020-08-27,IV,Systemic
+P0135,Pembrolizumab,IO Mono,2020-02-16,2020-10-20,IV,Systemic
+P0135,Docetaxel,Chemo,2020-11-21,2021-02-17,IV,Systemic
+P0136,Docetaxel,Chemo,2017-11-27,2018-02-27,IV,Systemic
+P0137,Pembrolizumab,IO Mono,2020-03-06,2020-10-04,IV,Systemic
+P0137,Docetaxel,Chemo,2020-11-17,2021-03-03,IV,Systemic
+P0138,Pembrolizumab,IO Mono,2018-06-09,2019-01-14,IV,Systemic
+P0138,Docetaxel,Chemo,2019-02-24,2019-07-15,IV,Systemic
+P0139,Pembrolizumab,IO Mono,2017-08-14,2018-01-27,IV,Systemic
+P0140,Pembrolizumab,IO Mono,2018-08-02,2018-11-01,IV,Systemic
+P0140,Docetaxel,Chemo,2018-11-21,2019-02-14,IV,Systemic
+P0141,Pembrolizumab,IO Mono,2020-01-22,2020-07-17,IV,Systemic
+P0142,Docetaxel,Chemo,2019-11-14,2020-04-24,IV,Systemic
+P0143,Pembrolizumab,IO Mono,2019-06-30,2020-02-15,IV,Systemic
+P0144,Pembrolizumab,IO Mono,2017-05-18,2017-10-28,IV,Systemic
+P0145,Pembrolizumab,IO Mono,2018-08-29,2019-05-14,IV,Systemic
+P0146,Pembrolizumab,IO Mono,2019-12-16,2020-06-28,IV,Systemic
+P0147,Pembrolizumab,IO Mono,2018-05-26,2018-08-30,IV,Systemic
+P0148,Docetaxel,Chemo,2019-04-06,2019-12-11,IV,Systemic
+P0149,Docetaxel,Chemo,2019-01-19,2019-07-12,IV,Systemic
+P0149,Pembrolizumab,IO Mono,2019-07-29,2019-10-07,IV,Systemic
+P0150,Pembrolizumab,IO Mono,2018-08-08,2019-02-21,IV,Systemic
+P0151,Docetaxel,Chemo,2018-02-22,2018-11-03,IV,Systemic
+P0152,Docetaxel,Chemo,2019-07-07,2019-12-28,IV,Systemic
+P0153,Docetaxel,Chemo,2020-03-14,2020-11-26,IV,Systemic
+P0153,Pembrolizumab,IO Mono,2021-01-05,2021-03-21,IV,Systemic
+P0154,Pembrolizumab,IO Mono,2019-08-07,2020-01-11,IV,Systemic
+P0155,Pembrolizumab,IO Mono,2017-06-05,2018-02-08,IV,Systemic
+P0155,Docetaxel,Chemo,2018-03-18,2018-06-29,IV,Systemic
+P0156,Pembrolizumab,IO Mono,2020-01-12,2020-08-28,IV,Systemic
+P0156,Docetaxel,Chemo,2020-10-12,2021-04-01,IV,Systemic
+P0157,Docetaxel,Chemo,2018-10-08,2019-04-12,IV,Systemic
+P0157,Pembrolizumab,IO Mono,2019-05-07,2019-09-12,IV,Systemic
+P0158,Pembrolizumab,IO Mono,2018-03-02,2018-06-27,IV,Systemic
+P0159,Pembrolizumab,IO Mono,2018-03-12,2018-09-27,IV,Systemic
+P0160,Docetaxel,Chemo,2019-04-11,2019-10-26,IV,Systemic
+P0161,Docetaxel,Chemo,2019-04-18,2019-10-02,IV,Systemic
+P0161,Pembrolizumab,IO Mono,2019-10-21,2020-02-25,IV,Systemic
+P0162,Docetaxel,Chemo,2017-12-24,2018-09-20,IV,Systemic
+P0163,Pembrolizumab,IO Mono,2018-04-28,2018-11-04,IV,Systemic
+P0164,Pembrolizumab,IO Mono,2018-01-06,2018-06-18,IV,Systemic
+P0165,Pembrolizumab,IO Mono,2019-10-06,2020-05-25,IV,Systemic
+P0165,Docetaxel,Chemo,2020-06-26,2020-10-17,IV,Systemic
+P0166,Pembrolizumab,IO Mono,2019-11-28,2020-04-16,IV,Systemic
+P0166,Docetaxel,Chemo,2020-05-21,2020-07-23,IV,Systemic
+P0167,Pembrolizumab,IO Mono,2018-03-08,2018-09-08,IV,Systemic
+P0168,Pembrolizumab,IO Mono,2018-05-19,2018-09-21,IV,Systemic
+P0169,Pembrolizumab,IO Mono,2018-12-05,2019-06-10,IV,Systemic
+P0170,Docetaxel,Chemo,2017-04-12,2017-07-19,IV,Systemic
+P0171,Pembrolizumab,IO Mono,2018-04-05,2018-11-26,IV,Systemic
+P0172,Docetaxel,Chemo,2018-06-11,2018-11-10,IV,Systemic
+P0173,Pembrolizumab,IO Mono,2017-08-01,2018-02-11,IV,Systemic
+P0174,Pembrolizumab,IO Mono,2018-04-30,2018-10-29,IV,Systemic
+P0175,Docetaxel,Chemo,2018-09-06,2019-05-26,IV,Systemic
+P0175,Pembrolizumab,IO Mono,2019-07-06,2019-10-15,IV,Systemic
+P0176,Pembrolizumab,IO Mono,2019-05-05,2019-10-21,IV,Systemic
+P0176,Docetaxel,Chemo,2019-11-08,2020-04-13,IV,Systemic
+P0177,Pembrolizumab,IO Mono,2020-02-18,2020-05-18,IV,Systemic
+P0177,Docetaxel,Chemo,2020-06-26,2020-09-10,IV,Systemic
+P0178,Pembrolizumab,IO Mono,2018-11-25,2019-06-14,IV,Systemic
+P0179,Pembrolizumab,IO Mono,2018-05-16,2018-11-09,IV,Systemic
+P0180,Pembrolizumab,IO Mono,2019-05-11,2020-01-25,IV,Systemic
+P0181,Pembrolizumab,IO Mono,2020-02-05,2020-08-02,IV,Systemic
+P0182,Docetaxel,Chemo,2017-09-07,2018-01-12,IV,Systemic
+P0183,Docetaxel,Chemo,2017-07-27,2018-03-05,IV,Systemic
+P0184,Docetaxel,Chemo,2019-12-09,2020-05-14,IV,Systemic
+P0185,Docetaxel,Chemo,2019-05-17,2019-12-22,IV,Systemic
+P0186,Docetaxel,Chemo,2019-05-19,2019-12-20,IV,Systemic
+P0187,Docetaxel,Chemo,2017-05-07,2018-01-19,IV,Systemic
+P0187,Pembrolizumab,IO Mono,2018-02-12,2018-07-19,IV,Systemic
+P0188,Docetaxel,Chemo,2020-05-18,2021-02-08,IV,Systemic
+P0189,Docetaxel,Chemo,2018-01-25,2018-07-13,IV,Systemic
+P0190,Docetaxel,Chemo,2018-09-07,2019-04-27,IV,Systemic
+P0191,Pembrolizumab,IO Mono,2019-06-27,2020-02-29,IV,Systemic
+P0192,Pembrolizumab,IO Mono,2019-11-08,2020-05-28,IV,Systemic
+P0193,Pembrolizumab,IO Mono,2017-12-21,2018-07-22,IV,Systemic
+P0194,Docetaxel,Chemo,2019-08-12,2020-01-04,IV,Systemic
+P0195,Docetaxel,Chemo,2018-03-09,2018-07-20,IV,Systemic
+P0195,Pembrolizumab,IO Mono,2018-08-25,2019-02-18,IV,Systemic
+P0196,Pembrolizumab,IO Mono,2019-11-25,2020-08-21,IV,Systemic
+P0196,Docetaxel,Chemo,2020-09-26,2020-12-22,IV,Systemic
+P0197,Pembrolizumab,IO Mono,2019-07-23,2019-11-05,IV,Systemic
+P0198,Docetaxel,Chemo,2018-10-12,2019-06-03,IV,Systemic
+P0199,Pembrolizumab,IO Mono,2018-04-06,2018-09-19,IV,Systemic
+P0200,Docetaxel,Chemo,2017-07-19,2017-11-30,IV,Systemic
+P0201,Pembrolizumab,IO Mono,2020-05-19,2020-11-24,IV,Systemic
+P0202,Pembrolizumab,IO Mono,2019-05-02,2019-08-18,IV,Systemic
+P0203,Docetaxel,Chemo,2019-05-07,2019-08-11,IV,Systemic
+P0204,Docetaxel,Chemo,2020-06-01,2020-10-02,IV,Systemic
+P0205,Pembrolizumab,IO Mono,2018-06-08,2018-10-30,IV,Systemic
+P0206,Pembrolizumab,IO Mono,2019-01-23,2019-06-03,IV,Systemic
+P0206,Docetaxel,Chemo,2019-06-23,2019-10-29,IV,Systemic
+P0207,Pembrolizumab,IO Mono,2019-07-16,2020-02-12,IV,Systemic
+P0208,Pembrolizumab,IO Mono,2017-08-24,2018-03-29,IV,Systemic
+P0208,Docetaxel,Chemo,2018-04-19,2018-08-21,IV,Systemic
+P0209,Pembrolizumab,IO Mono,2017-11-18,2018-05-18,IV,Systemic
+P0210,Docetaxel,Chemo,2017-05-11,2017-10-25,IV,Systemic
+P0210,Pembrolizumab,IO Mono,2017-11-28,2018-03-16,IV,Systemic
+P0211,Pembrolizumab,IO Mono,2017-08-13,2017-11-19,IV,Systemic
+P0211,Docetaxel,Chemo,2017-12-28,2018-04-23,IV,Systemic
+P0212,Docetaxel,Chemo,2019-09-05,2020-02-03,IV,Systemic
+P0213,Docetaxel,Chemo,2019-10-11,2020-02-17,IV,Systemic
+P0214,Docetaxel,Chemo,2018-05-29,2018-10-28,IV,Systemic
+P0214,Pembrolizumab,IO Mono,2018-11-28,2019-02-28,IV,Systemic
+P0215,Pembrolizumab,IO Mono,2019-02-04,2019-09-22,IV,Systemic
+P0216,Docetaxel,Chemo,2019-11-27,2020-05-31,IV,Systemic
+P0217,Pembrolizumab,IO Mono,2018-12-26,2019-05-07,IV,Systemic
+P0218,Pembrolizumab,IO Mono,2019-11-14,2020-06-12,IV,Systemic
+P0218,Docetaxel,Chemo,2020-07-26,2020-09-29,IV,Systemic
+P0219,Pembrolizumab,IO Mono,2019-12-04,2020-04-28,IV,Systemic
+P0220,Pembrolizumab,IO Mono,2019-06-29,2019-10-17,IV,Systemic
+P0221,Docetaxel,Chemo,2017-08-24,2018-02-09,IV,Systemic
+P0222,Docetaxel,Chemo,2018-10-29,2019-05-22,IV,Systemic
+P0223,Pembrolizumab,IO Mono,2017-08-20,2017-12-12,IV,Systemic
+P0224,Pembrolizumab,IO Mono,2020-02-23,2020-09-19,IV,Systemic
+P0225,Pembrolizumab,IO Mono,2020-02-14,2020-11-04,IV,Systemic
+P0226,Docetaxel,Chemo,2019-12-01,2020-07-05,IV,Systemic
+P0227,Pembrolizumab,IO Mono,2017-04-02,2017-11-08,IV,Systemic
+P0228,Pembrolizumab,IO Mono,2018-04-22,2018-08-29,IV,Systemic
+P0228,Docetaxel,Chemo,2018-10-12,2019-03-29,IV,Systemic
+P0229,Docetaxel,Chemo,2019-09-11,2020-02-02,IV,Systemic
+P0230,Docetaxel,Chemo,2018-08-03,2019-02-06,IV,Systemic
+P0230,Pembrolizumab,IO Mono,2019-03-14,2019-09-01,IV,Systemic
+P0231,Pembrolizumab,IO Mono,2017-06-09,2017-12-30,IV,Systemic
+P0231,Docetaxel,Chemo,2018-01-29,2018-06-24,IV,Systemic
+P0232,Pembrolizumab,IO Mono,2019-12-19,2020-06-06,IV,Systemic
+P0233,Docetaxel,Chemo,2019-08-08,2019-11-24,IV,Systemic
+P0234,Pembrolizumab,IO Mono,2019-12-26,2020-08-06,IV,Systemic
+P0235,Pembrolizumab,IO Mono,2018-12-13,2019-04-23,IV,Systemic
+P0236,Pembrolizumab,IO Mono,2020-05-26,2020-09-12,IV,Systemic
+P0237,Docetaxel,Chemo,2017-11-05,2018-03-01,IV,Systemic
+P0237,Pembrolizumab,IO Mono,2018-04-14,2018-08-13,IV,Systemic
+P0238,Pembrolizumab,IO Mono,2018-02-26,2018-09-03,IV,Systemic
+P0239,Pembrolizumab,IO Mono,2018-03-14,2018-08-19,IV,Systemic
+P0240,Docetaxel,Chemo,2017-07-13,2018-02-04,IV,Systemic
+P0241,Pembrolizumab,IO Mono,2019-05-04,2019-10-21,IV,Systemic
+P0242,Docetaxel,Chemo,2020-06-24,2021-03-08,IV,Systemic
+P0243,Pembrolizumab,IO Mono,2017-07-12,2018-03-16,IV,Systemic
+P0244,Pembrolizumab,IO Mono,2018-01-27,2018-05-25,IV,Systemic
+P0244,Docetaxel,Chemo,2018-06-26,2018-09-17,IV,Systemic
+P0245,Pembrolizumab,IO Mono,2018-04-27,2018-08-08,IV,Systemic
+P0245,Docetaxel,Chemo,2018-08-31,2018-12-25,IV,Systemic
+P0246,Docetaxel,Chemo,2017-10-06,2018-01-15,IV,Systemic
+P0246,Pembrolizumab,IO Mono,2018-02-27,2018-07-24,IV,Systemic
+P0247,Docetaxel,Chemo,2018-03-15,2018-09-19,IV,Systemic
+P0248,Pembrolizumab,IO Mono,2019-01-02,2019-05-03,IV,Systemic
+P0249,Docetaxel,Chemo,2019-09-09,2020-05-07,IV,Systemic
+P0249,Pembrolizumab,IO Mono,2020-05-23,2020-10-15,IV,Systemic
+P0250,Docetaxel,Chemo,2019-05-15,2019-09-08,IV,Systemic
+P0250,Pembrolizumab,IO Mono,2019-10-03,2019-12-21,IV,Systemic
+P0251,Docetaxel,Chemo,2018-05-26,2018-10-27,IV,Systemic
+P0251,Pembrolizumab,IO Mono,2018-11-22,2019-01-21,IV,Systemic
+P0252,Pembrolizumab,IO Mono,2018-10-13,2019-01-20,IV,Systemic
+P0252,Docetaxel,Chemo,2019-03-01,2019-08-03,IV,Systemic
+P0253,Pembrolizumab,IO Mono,2018-04-12,2018-10-21,IV,Systemic
+P0254,Pembrolizumab,IO Mono,2017-09-15,2018-05-08,IV,Systemic
+P0255,Pembrolizumab,IO Mono,2018-08-02,2019-04-08,IV,Systemic
+P0256,Docetaxel,Chemo,2019-04-16,2019-08-01,IV,Systemic
+P0257,Docetaxel,Chemo,2017-05-09,2018-01-30,IV,Systemic
+P0258,Pembrolizumab,IO Mono,2017-08-26,2018-05-14,IV,Systemic
+P0259,Docetaxel,Chemo,2019-01-01,2019-06-10,IV,Systemic
+P0260,Pembrolizumab,IO Mono,2019-09-15,2020-04-28,IV,Systemic
+P0261,Pembrolizumab,IO Mono,2019-07-22,2020-04-15,IV,Systemic
+P0262,Pembrolizumab,IO Mono,2020-02-22,2020-10-01,IV,Systemic
+P0263,Docetaxel,Chemo,2018-08-17,2019-04-21,IV,Systemic
+P0264,Docetaxel,Chemo,2018-07-06,2019-03-05,IV,Systemic
+P0265,Pembrolizumab,IO Mono,2019-02-19,2019-10-16,IV,Systemic
+P0265,Docetaxel,Chemo,2019-11-14,2020-02-01,IV,Systemic
+P0266,Pembrolizumab,IO Mono,2018-03-31,2018-10-31,IV,Systemic
+P0266,Docetaxel,Chemo,2018-11-17,2019-04-04,IV,Systemic
+P0267,Docetaxel,Chemo,2017-10-07,2018-04-02,IV,Systemic
+P0267,Pembrolizumab,IO Mono,2018-04-22,2018-08-16,IV,Systemic
+P0268,Docetaxel,Chemo,2018-03-01,2018-09-01,IV,Systemic
+P0269,Pembrolizumab,IO Mono,2019-03-15,2019-10-23,IV,Systemic
+P0270,Docetaxel,Chemo,2018-04-28,2018-09-06,IV,Systemic
+P0270,Pembrolizumab,IO Mono,2018-10-01,2019-03-12,IV,Systemic
+P0271,Docetaxel,Chemo,2020-06-26,2021-02-16,IV,Systemic
+P0272,Pembrolizumab,IO Mono,2017-05-03,2017-11-16,IV,Systemic
+P0273,Docetaxel,Chemo,2018-06-23,2018-11-30,IV,Systemic
+P0274,Pembrolizumab,IO Mono,2019-08-11,2020-03-06,IV,Systemic
+P0275,Pembrolizumab,IO Mono,2019-03-28,2019-08-09,IV,Systemic
+P0276,Pembrolizumab,IO Mono,2018-07-20,2019-02-20,IV,Systemic
+P0276,Docetaxel,Chemo,2019-03-20,2019-08-04,IV,Systemic
+P0277,Pembrolizumab,IO Mono,2019-11-29,2020-05-06,IV,Systemic
+P0278,Pembrolizumab,IO Mono,2018-06-11,2019-02-15,IV,Systemic
+P0278,Docetaxel,Chemo,2019-03-22,2019-08-14,IV,Systemic
+P0279,Pembrolizumab,IO Mono,2019-03-18,2019-08-28,IV,Systemic
+P0279,Docetaxel,Chemo,2019-10-09,2020-02-21,IV,Systemic
+P0280,Pembrolizumab,IO Mono,2019-12-29,2020-06-28,IV,Systemic
+P0280,Docetaxel,Chemo,2020-07-18,2020-09-28,IV,Systemic
+P0281,Pembrolizumab,IO Mono,2018-10-29,2019-05-26,IV,Systemic
+P0282,Pembrolizumab,IO Mono,2018-07-29,2019-03-13,IV,Systemic
+P0282,Docetaxel,Chemo,2019-04-12,2019-08-01,IV,Systemic
+P0283,Pembrolizumab,IO Mono,2019-01-21,2019-09-01,IV,Systemic
+P0284,Docetaxel,Chemo,2020-01-22,2020-09-04,IV,Systemic
+P0284,Pembrolizumab,IO Mono,2020-10-06,2020-12-25,IV,Systemic
+P0285,Pembrolizumab,IO Mono,2019-01-15,2019-05-08,IV,Systemic
+P0286,Docetaxel,Chemo,2018-04-29,2018-12-26,IV,Systemic
+P0287,Docetaxel,Chemo,2017-06-16,2017-09-16,IV,Systemic
+P0288,Docetaxel,Chemo,2020-01-16,2020-07-24,IV,Systemic
+P0288,Pembrolizumab,IO Mono,2020-08-28,2020-11-30,IV,Systemic
+P0289,Pembrolizumab,IO Mono,2018-01-14,2018-06-08,IV,Systemic
+P0290,Pembrolizumab,IO Mono,2019-09-10,2020-01-17,IV,Systemic
+P0290,Docetaxel,Chemo,2020-02-13,2020-06-29,IV,Systemic
+P0291,Pembrolizumab,IO Mono,2018-10-19,2019-06-06,IV,Systemic
+P0292,Docetaxel,Chemo,2019-04-20,2019-10-25,IV,Systemic
+P0293,Docetaxel,Chemo,2017-11-05,2018-02-04,IV,Systemic
+P0293,Pembrolizumab,IO Mono,2018-03-09,2018-07-12,IV,Systemic
+P0294,Pembrolizumab,IO Mono,2020-01-07,2020-05-27,IV,Systemic
+P0294,Docetaxel,Chemo,2020-07-06,2020-12-02,IV,Systemic
+P0295,Docetaxel,Chemo,2018-10-12,2019-01-31,IV,Systemic
+P0296,Docetaxel,Chemo,2020-01-19,2020-09-04,IV,Systemic
+P0297,Docetaxel,Chemo,2018-08-31,2019-02-20,IV,Systemic
+P0298,Pembrolizumab,IO Mono,2019-09-07,2019-12-18,IV,Systemic
+P0298,Docetaxel,Chemo,2020-01-21,2020-07-07,IV,Systemic
+P0299,Pembrolizumab,IO Mono,2019-06-13,2019-09-22,IV,Systemic
+P0300,Docetaxel,Chemo,2017-07-28,2018-01-30,IV,Systemic
+P0300,Pembrolizumab,IO Mono,2018-03-06,2018-07-23,IV,Systemic
+P0301,Docetaxel,Chemo,2018-07-29,2019-03-03,IV,Systemic
+P0301,Pembrolizumab,IO Mono,2019-03-19,2019-09-14,IV,Systemic
+P0302,Docetaxel,Chemo,2018-01-15,2018-04-19,IV,Systemic
+P0303,Docetaxel,Chemo,2018-04-05,2018-11-06,IV,Systemic
+P0304,Pembrolizumab,IO Mono,2019-03-24,2019-11-06,IV,Systemic
+P0305,Docetaxel,Chemo,2019-04-13,2019-12-20,IV,Systemic
+P0306,Docetaxel,Chemo,2018-04-13,2018-08-11,IV,Systemic
+P0306,Pembrolizumab,IO Mono,2018-08-31,2019-02-15,IV,Systemic
+P0307,Pembrolizumab,IO Mono,2019-03-01,2019-08-03,IV,Systemic
+P0308,Docetaxel,Chemo,2019-08-02,2020-04-07,IV,Systemic
+P0309,Pembrolizumab,IO Mono,2019-10-27,2020-07-20,IV,Systemic
+P0309,Docetaxel,Chemo,2020-08-14,2020-12-22,IV,Systemic
+P0310,Docetaxel,Chemo,2018-06-12,2018-10-18,IV,Systemic
+P0311,Pembrolizumab,IO Mono,2018-08-06,2019-03-22,IV,Systemic
+P0312,Pembrolizumab,IO Mono,2020-04-22,2020-09-28,IV,Systemic
+P0312,Docetaxel,Chemo,2020-11-12,2021-04-06,IV,Systemic
+P0313,Docetaxel,Chemo,2017-08-27,2018-02-16,IV,Systemic
+P0313,Pembrolizumab,IO Mono,2018-03-29,2018-09-17,IV,Systemic
+P0314,Pembrolizumab,IO Mono,2019-12-07,2020-06-06,IV,Systemic
+P0315,Docetaxel,Chemo,2020-02-18,2020-07-05,IV,Systemic
+P0316,Docetaxel,Chemo,2019-10-04,2020-01-23,IV,Systemic
+P0317,Docetaxel,Chemo,2017-08-06,2018-03-16,IV,Systemic
+P0317,Pembrolizumab,IO Mono,2018-04-04,2018-09-28,IV,Systemic
+P0318,Pembrolizumab,IO Mono,2019-11-15,2020-06-08,IV,Systemic
+P0319,Pembrolizumab,IO Mono,2018-10-19,2019-03-21,IV,Systemic
+P0320,Pembrolizumab,IO Mono,2019-01-16,2019-10-02,IV,Systemic
+P0320,Docetaxel,Chemo,2019-10-27,2020-03-16,IV,Systemic
+P0321,Pembrolizumab,IO Mono,2019-06-11,2019-12-04,IV,Systemic
+P0321,Docetaxel,Chemo,2020-01-08,2020-06-17,IV,Systemic
+P0322,Pembrolizumab,IO Mono,2018-09-28,2019-06-07,IV,Systemic
+P0323,Pembrolizumab,IO Mono,2018-08-07,2018-11-06,IV,Systemic
+P0324,Docetaxel,Chemo,2017-07-16,2018-03-31,IV,Systemic
+P0324,Pembrolizumab,IO Mono,2018-04-18,2018-10-13,IV,Systemic
+P0325,Docetaxel,Chemo,2019-12-15,2020-06-13,IV,Systemic
+P0326,Pembrolizumab,IO Mono,2019-06-01,2019-10-13,IV,Systemic
+P0327,Docetaxel,Chemo,2017-10-28,2018-04-26,IV,Systemic
+P0328,Docetaxel,Chemo,2019-11-15,2020-07-15,IV,Systemic
+P0328,Pembrolizumab,IO Mono,2020-08-07,2020-11-21,IV,Systemic
+P0329,Pembrolizumab,IO Mono,2019-12-17,2020-05-07,IV,Systemic
+P0329,Docetaxel,Chemo,2020-05-25,2020-10-18,IV,Systemic
+P0330,Pembrolizumab,IO Mono,2020-03-21,2020-08-10,IV,Systemic
+P0331,Docetaxel,Chemo,2019-11-14,2020-07-14,IV,Systemic
+P0332,Pembrolizumab,IO Mono,2019-04-19,2019-12-11,IV,Systemic
+P0333,Docetaxel,Chemo,2019-12-28,2020-06-27,IV,Systemic
+P0334,Pembrolizumab,IO Mono,2017-07-24,2018-04-18,IV,Systemic
+P0335,Docetaxel,Chemo,2018-04-09,2018-09-09,IV,Systemic
+P0336,Pembrolizumab,IO Mono,2019-09-20,2019-12-29,IV,Systemic
+P0336,Docetaxel,Chemo,2020-02-06,2020-06-19,IV,Systemic
+P0337,Docetaxel,Chemo,2017-10-12,2018-06-13,IV,Systemic
+P0338,Docetaxel,Chemo,2018-12-25,2019-07-04,IV,Systemic
+P0339,Docetaxel,Chemo,2019-10-26,2020-04-23,IV,Systemic
+P0339,Pembrolizumab,IO Mono,2020-05-21,2020-10-09,IV,Systemic
+P0340,Pembrolizumab,IO Mono,2020-04-03,2020-11-01,IV,Systemic
+P0341,Docetaxel,Chemo,2019-09-18,2020-03-24,IV,Systemic
+P0342,Pembrolizumab,IO Mono,2019-08-17,2020-04-18,IV,Systemic
+P0343,Docetaxel,Chemo,2018-10-18,2019-02-09,IV,Systemic
+P0344,Pembrolizumab,IO Mono,2018-02-18,2018-08-10,IV,Systemic
+P0344,Docetaxel,Chemo,2018-09-11,2018-11-11,IV,Systemic
+P0345,Docetaxel,Chemo,2020-03-07,2020-10-08,IV,Systemic
+P0346,Pembrolizumab,IO Mono,2018-07-31,2019-01-05,IV,Systemic
+P0347,Pembrolizumab,IO Mono,2020-01-24,2020-10-01,IV,Systemic
+P0348,Pembrolizumab,IO Mono,2018-11-24,2019-03-03,IV,Systemic
+P0349,Pembrolizumab,IO Mono,2018-10-29,2019-04-21,IV,Systemic
+P0349,Docetaxel,Chemo,2019-05-10,2019-10-28,IV,Systemic
+P0350,Pembrolizumab,IO Mono,2020-04-13,2021-01-04,IV,Systemic
+P0351,Docetaxel,Chemo,2017-10-08,2018-05-18,IV,Systemic
+P0352,Docetaxel,Chemo,2018-04-24,2018-10-20,IV,Systemic
+P0353,Pembrolizumab,IO Mono,2018-02-20,2018-06-15,IV,Systemic
+P0353,Docetaxel,Chemo,2018-07-28,2018-10-10,IV,Systemic
+P0354,Docetaxel,Chemo,2020-03-18,2020-10-16,IV,Systemic
+P0354,Pembrolizumab,IO Mono,2020-11-14,2021-02-18,IV,Systemic
+P0355,Pembrolizumab,IO Mono,2019-04-22,2019-07-23,IV,Systemic
+P0356,Pembrolizumab,IO Mono,2018-07-24,2019-01-24,IV,Systemic
+P0357,Docetaxel,Chemo,2020-01-16,2020-06-08,IV,Systemic
+P0358,Docetaxel,Chemo,2019-11-13,2020-04-16,IV,Systemic
+P0359,Pembrolizumab,IO Mono,2018-11-01,2019-07-14,IV,Systemic
+P0360,Pembrolizumab,IO Mono,2019-06-19,2019-11-17,IV,Systemic
+P0360,Docetaxel,Chemo,2019-12-14,2020-05-10,IV,Systemic
+P0361,Pembrolizumab,IO Mono,2018-01-03,2018-08-19,IV,Systemic
+P0362,Docetaxel,Chemo,2018-06-09,2018-11-09,IV,Systemic
+P0363,Docetaxel,Chemo,2018-09-27,2019-03-20,IV,Systemic
+P0364,Pembrolizumab,IO Mono,2020-01-28,2020-05-16,IV,Systemic
+P0365,Pembrolizumab,IO Mono,2020-02-21,2020-07-05,IV,Systemic
+P0365,Docetaxel,Chemo,2020-08-12,2021-01-11,IV,Systemic
+P0366,Docetaxel,Chemo,2019-07-16,2019-10-22,IV,Systemic
+P0366,Pembrolizumab,IO Mono,2019-11-30,2020-02-07,IV,Systemic
+P0367,Docetaxel,Chemo,2020-04-19,2020-08-15,IV,Systemic
+P0368,Docetaxel,Chemo,2018-07-27,2018-11-29,IV,Systemic
+P0369,Pembrolizumab,IO Mono,2017-07-05,2017-12-27,IV,Systemic
+P0370,Pembrolizumab,IO Mono,2018-05-05,2019-01-18,IV,Systemic
+P0371,Pembrolizumab,IO Mono,2018-10-29,2019-04-16,IV,Systemic
+P0372,Pembrolizumab,IO Mono,2018-06-09,2019-03-01,IV,Systemic
+P0373,Pembrolizumab,IO Mono,2020-02-27,2020-06-09,IV,Systemic
+P0374,Pembrolizumab,IO Mono,2019-06-24,2019-12-03,IV,Systemic
+P0374,Docetaxel,Chemo,2020-01-12,2020-06-07,IV,Systemic
+P0375,Pembrolizumab,IO Mono,2017-10-08,2018-04-05,IV,Systemic
+P0375,Docetaxel,Chemo,2018-05-05,2018-08-15,IV,Systemic
+P0376,Docetaxel,Chemo,2017-12-31,2018-06-10,IV,Systemic
+P0377,Pembrolizumab,IO Mono,2018-05-04,2018-12-12,IV,Systemic
+P0378,Pembrolizumab,IO Mono,2018-12-14,2019-04-24,IV,Systemic
+P0378,Docetaxel,Chemo,2019-06-03,2019-09-28,IV,Systemic
+P0379,Docetaxel,Chemo,2017-11-21,2018-04-05,IV,Systemic
+P0379,Pembrolizumab,IO Mono,2018-04-27,2018-10-20,IV,Systemic
+P0380,Pembrolizumab,IO Mono,2017-05-31,2018-01-30,IV,Systemic
+P0381,Docetaxel,Chemo,2019-05-25,2019-11-04,IV,Systemic
+P0382,Docetaxel,Chemo,2019-07-11,2020-03-09,IV,Systemic
+P0383,Pembrolizumab,IO Mono,2017-10-31,2018-06-02,IV,Systemic
+P0384,Docetaxel,Chemo,2019-06-26,2019-11-20,IV,Systemic
+P0385,Pembrolizumab,IO Mono,2017-12-25,2018-06-19,IV,Systemic
+P0386,Docetaxel,Chemo,2018-04-14,2018-12-09,IV,Systemic
+P0387,Pembrolizumab,IO Mono,2019-03-02,2019-09-10,IV,Systemic
+P0388,Pembrolizumab,IO Mono,2019-11-10,2020-04-12,IV,Systemic
+P0388,Docetaxel,Chemo,2020-05-22,2020-07-21,IV,Systemic
+P0389,Pembrolizumab,IO Mono,2020-03-06,2020-09-28,IV,Systemic
+P0389,Docetaxel,Chemo,2020-11-10,2021-04-23,IV,Systemic
+P0390,Pembrolizumab,IO Mono,2018-12-15,2019-03-17,IV,Systemic
+P0391,Pembrolizumab,IO Mono,2017-08-24,2018-02-04,IV,Systemic
+P0392,Docetaxel,Chemo,2019-04-29,2019-09-10,IV,Systemic
+P0393,Pembrolizumab,IO Mono,2019-04-26,2019-08-17,IV,Systemic
+P0393,Docetaxel,Chemo,2019-09-02,2019-11-24,IV,Systemic
+P0394,Pembrolizumab,IO Mono,2019-12-24,2020-04-19,IV,Systemic
+P0394,Docetaxel,Chemo,2020-05-10,2020-07-24,IV,Systemic
+P0395,Docetaxel,Chemo,2018-02-04,2018-07-02,IV,Systemic
+P0396,Docetaxel,Chemo,2017-05-28,2018-01-16,IV,Systemic
+P0397,Pembrolizumab,IO Mono,2018-01-03,2018-04-13,IV,Systemic
+P0398,Pembrolizumab,IO Mono,2019-10-11,2020-05-02,IV,Systemic
+P0399,Pembrolizumab,IO Mono,2018-12-14,2019-05-21,IV,Systemic
+P0399,Docetaxel,Chemo,2019-06-13,2019-10-25,IV,Systemic
+P0400,Docetaxel,Chemo,2017-07-19,2018-01-27,IV,Systemic
+P0401,Pembrolizumab,IO Mono,2019-11-11,2020-08-04,IV,Systemic
+P0402,Pembrolizumab,IO Mono,2017-11-21,2018-04-18,IV,Systemic
+P0403,Docetaxel,Chemo,2019-08-11,2019-12-27,IV,Systemic
+P0404,Pembrolizumab,IO Mono,2017-06-23,2017-12-30,IV,Systemic
+P0405,Docetaxel,Chemo,2017-11-01,2018-01-31,IV,Systemic
+P0406,Pembrolizumab,IO Mono,2017-08-27,2018-05-03,IV,Systemic
+P0407,Pembrolizumab,IO Mono,2020-02-17,2020-09-10,IV,Systemic
+P0408,Docetaxel,Chemo,2017-08-28,2017-12-23,IV,Systemic
+P0409,Pembrolizumab,IO Mono,2019-09-28,2020-02-20,IV,Systemic
+P0409,Docetaxel,Chemo,2020-04-03,2020-07-25,IV,Systemic
+P0410,Pembrolizumab,IO Mono,2018-09-28,2019-01-31,IV,Systemic
+P0410,Docetaxel,Chemo,2019-03-10,2019-07-27,IV,Systemic
+P0411,Pembrolizumab,IO Mono,2018-03-05,2018-07-30,IV,Systemic
+P0412,Docetaxel,Chemo,2019-02-09,2019-07-17,IV,Systemic
+P0412,Pembrolizumab,IO Mono,2019-08-21,2020-01-15,IV,Systemic
+P0413,Docetaxel,Chemo,2017-07-12,2018-01-24,IV,Systemic
+P0414,Pembrolizumab,IO Mono,2019-04-20,2019-10-27,IV,Systemic
+P0414,Docetaxel,Chemo,2019-11-13,2020-03-19,IV,Systemic
+P0415,Pembrolizumab,IO Mono,2017-11-11,2018-03-16,IV,Systemic
+P0415,Docetaxel,Chemo,2018-04-16,2018-08-03,IV,Systemic
+P0416,Pembrolizumab,IO Mono,2018-10-14,2019-06-29,IV,Systemic
+P0416,Docetaxel,Chemo,2019-07-14,2019-10-02,IV,Systemic
+P0417,Pembrolizumab,IO Mono,2019-04-22,2019-10-28,IV,Systemic
+P0418,Pembrolizumab,IO Mono,2017-08-19,2018-02-27,IV,Systemic
+P0418,Docetaxel,Chemo,2018-04-10,2018-08-01,IV,Systemic
+P0419,Docetaxel,Chemo,2017-11-12,2018-05-10,IV,Systemic
+P0420,Pembrolizumab,IO Mono,2018-06-28,2018-12-14,IV,Systemic
+P0421,Pembrolizumab,IO Mono,2017-03-15,2017-08-24,IV,Systemic
+P0421,Docetaxel,Chemo,2017-09-23,2018-03-02,IV,Systemic
+P0422,Pembrolizumab,IO Mono,2018-06-18,2018-09-17,IV,Systemic
+P0423,Docetaxel,Chemo,2018-01-14,2018-09-02,IV,Systemic
+P0424,Pembrolizumab,IO Mono,2019-10-24,2020-04-29,IV,Systemic
+P0425,Docetaxel,Chemo,2017-04-30,2018-01-23,IV,Systemic
+P0426,Pembrolizumab,IO Mono,2018-08-26,2019-01-03,IV,Systemic
+P0427,Docetaxel,Chemo,2019-10-08,2020-03-27,IV,Systemic
+P0427,Pembrolizumab,IO Mono,2020-04-21,2020-07-18,IV,Systemic
+P0428,Docetaxel,Chemo,2018-09-23,2019-05-05,IV,Systemic
+P0429,Pembrolizumab,IO Mono,2019-06-10,2020-01-18,IV,Systemic
+P0430,Pembrolizumab,IO Mono,2019-08-29,2020-03-11,IV,Systemic
+P0430,Docetaxel,Chemo,2020-04-04,2020-08-22,IV,Systemic
+P0431,Pembrolizumab,IO Mono,2017-05-03,2017-10-08,IV,Systemic
+P0432,Pembrolizumab,IO Mono,2019-11-02,2020-06-15,IV,Systemic
+P0433,Pembrolizumab,IO Mono,2020-03-19,2020-09-24,IV,Systemic
+P0434,Pembrolizumab,IO Mono,2019-12-31,2020-05-30,IV,Systemic
+P0435,Pembrolizumab,IO Mono,2020-05-15,2020-12-15,IV,Systemic
+P0435,Docetaxel,Chemo,2021-01-22,2021-04-06,IV,Systemic
+P0436,Docetaxel,Chemo,2017-10-04,2018-05-15,IV,Systemic
+P0437,Docetaxel,Chemo,2020-01-19,2020-09-21,IV,Systemic
+P0438,Pembrolizumab,IO Mono,2017-10-23,2018-01-24,IV,Systemic
+P0439,Docetaxel,Chemo,2019-07-26,2020-04-17,IV,Systemic
+P0440,Pembrolizumab,IO Mono,2019-01-24,2019-07-07,IV,Systemic
+P0441,Pembrolizumab,IO Mono,2018-02-11,2018-09-02,IV,Systemic
+P0442,Docetaxel,Chemo,2019-05-22,2019-10-22,IV,Systemic
+P0443,Pembrolizumab,IO Mono,2017-12-26,2018-04-14,IV,Systemic
+P0444,Docetaxel,Chemo,2018-01-22,2018-06-17,IV,Systemic
+P0445,Pembrolizumab,IO Mono,2019-09-18,2020-03-22,IV,Systemic
+P0446,Docetaxel,Chemo,2019-05-13,2019-09-16,IV,Systemic
+P0446,Pembrolizumab,IO Mono,2019-10-01,2020-03-16,IV,Systemic
+P0447,Docetaxel,Chemo,2018-09-13,2019-04-23,IV,Systemic
+P0447,Pembrolizumab,IO Mono,2019-06-06,2019-09-18,IV,Systemic
+P0448,Docetaxel,Chemo,2018-04-27,2018-12-09,IV,Systemic
+P0448,Pembrolizumab,IO Mono,2018-12-23,2019-04-28,IV,Systemic
+P0449,Docetaxel,Chemo,2019-10-10,2020-02-06,IV,Systemic
+P0449,Pembrolizumab,IO Mono,2020-03-19,2020-05-20,IV,Systemic
+P0450,Pembrolizumab,IO Mono,2020-06-03,2020-09-30,IV,Systemic
+P0450,Docetaxel,Chemo,2020-10-15,2021-02-13,IV,Systemic
+P0451,Pembrolizumab,IO Mono,2019-11-17,2020-02-17,IV,Systemic
+P0452,Pembrolizumab,IO Mono,2019-03-17,2019-07-09,IV,Systemic
+P0453,Pembrolizumab,IO Mono,2017-08-13,2017-12-24,IV,Systemic
+P0454,Pembrolizumab,IO Mono,2018-06-17,2019-01-22,IV,Systemic
+P0454,Docetaxel,Chemo,2019-02-13,2019-05-27,IV,Systemic
+P0455,Docetaxel,Chemo,2017-07-07,2017-12-07,IV,Systemic
+P0456,Pembrolizumab,IO Mono,2018-04-25,2018-09-08,IV,Systemic
+P0457,Pembrolizumab,IO Mono,2019-11-16,2020-04-30,IV,Systemic
+P0458,Pembrolizumab,IO Mono,2019-11-12,2020-04-07,IV,Systemic
+P0458,Docetaxel,Chemo,2020-04-30,2020-08-23,IV,Systemic
+P0459,Docetaxel,Chemo,2017-11-04,2018-07-22,IV,Systemic
+P0460,Pembrolizumab,IO Mono,2019-10-30,2020-02-26,IV,Systemic
+P0460,Docetaxel,Chemo,2020-03-16,2020-09-09,IV,Systemic
+P0461,Docetaxel,Chemo,2017-06-12,2017-11-03,IV,Systemic
+P0462,Pembrolizumab,IO Mono,2018-09-13,2019-02-06,IV,Systemic
+P0463,Docetaxel,Chemo,2019-08-29,2020-01-18,IV,Systemic
+P0463,Pembrolizumab,IO Mono,2020-02-28,2020-06-24,IV,Systemic
+P0464,Pembrolizumab,IO Mono,2018-12-13,2019-04-30,IV,Systemic
+P0465,Pembrolizumab,IO Mono,2019-08-01,2019-11-09,IV,Systemic
+P0466,Pembrolizumab,IO Mono,2018-11-17,2019-07-10,IV,Systemic
+P0466,Docetaxel,Chemo,2019-07-31,2019-11-19,IV,Systemic
+P0467,Pembrolizumab,IO Mono,2019-12-01,2020-04-14,IV,Systemic
+P0468,Pembrolizumab,IO Mono,2017-08-05,2018-05-02,IV,Systemic
+P0468,Docetaxel,Chemo,2018-06-02,2018-11-15,IV,Systemic
+P0469,Pembrolizumab,IO Mono,2020-01-10,2020-08-11,IV,Systemic
+P0469,Docetaxel,Chemo,2020-09-01,2021-02-05,IV,Systemic
+P0470,Docetaxel,Chemo,2018-11-27,2019-04-22,IV,Systemic
+P0471,Pembrolizumab,IO Mono,2018-06-07,2018-12-28,IV,Systemic
+P0472,Pembrolizumab,IO Mono,2019-12-10,2020-04-02,IV,Systemic
+P0473,Pembrolizumab,IO Mono,2019-02-06,2019-07-20,IV,Systemic
+P0474,Pembrolizumab,IO Mono,2018-05-25,2018-11-02,IV,Systemic
+P0475,Docetaxel,Chemo,2019-11-04,2020-07-05,IV,Systemic
+P0475,Pembrolizumab,IO Mono,2020-08-13,2020-11-07,IV,Systemic
+P0476,Pembrolizumab,IO Mono,2018-01-21,2018-07-12,IV,Systemic
+P0477,Pembrolizumab,IO Mono,2019-07-25,2020-04-09,IV,Systemic
+P0478,Docetaxel,Chemo,2017-10-20,2018-07-05,IV,Systemic
+P0478,Pembrolizumab,IO Mono,2018-07-23,2018-12-12,IV,Systemic
+P0479,Docetaxel,Chemo,2019-01-11,2019-07-16,IV,Systemic
+P0479,Pembrolizumab,IO Mono,2019-08-21,2019-10-26,IV,Systemic
+P0480,Docetaxel,Chemo,2018-10-28,2019-02-20,IV,Systemic
+P0481,Pembrolizumab,IO Mono,2017-07-28,2018-02-08,IV,Systemic
+P0482,Docetaxel,Chemo,2019-09-04,2020-05-27,IV,Systemic
+P0483,Docetaxel,Chemo,2019-08-18,2019-12-07,IV,Systemic
+P0484,Docetaxel,Chemo,2019-10-01,2020-06-02,IV,Systemic
+P0485,Docetaxel,Chemo,2017-07-29,2017-11-18,IV,Systemic
+P0485,Pembrolizumab,IO Mono,2017-12-19,2018-06-10,IV,Systemic
+P0486,Docetaxel,Chemo,2019-03-26,2019-10-18,IV,Systemic
+P0487,Pembrolizumab,IO Mono,2018-08-20,2019-04-10,IV,Systemic
+P0488,Pembrolizumab,IO Mono,2019-10-11,2020-06-17,IV,Systemic
+P0489,Docetaxel,Chemo,2018-09-12,2019-05-25,IV,Systemic
+P0490,Pembrolizumab,IO Mono,2018-04-14,2018-08-31,IV,Systemic
+P0490,Docetaxel,Chemo,2018-10-07,2018-12-23,IV,Systemic
+P0491,Docetaxel,Chemo,2017-03-30,2017-11-29,IV,Systemic
+P0492,Pembrolizumab,IO Mono,2018-04-12,2018-09-22,IV,Systemic
+P0492,Docetaxel,Chemo,2018-11-04,2019-01-31,IV,Systemic
+P0493,Pembrolizumab,IO Mono,2018-02-16,2018-07-25,IV,Systemic
+P0494,Docetaxel,Chemo,2019-06-15,2019-09-18,IV,Systemic
+P0495,Pembrolizumab,IO Mono,2020-01-17,2020-09-02,IV,Systemic
+P0496,Pembrolizumab,IO Mono,2018-10-27,2019-02-15,IV,Systemic
+P0497,Pembrolizumab,IO Mono,2018-06-04,2019-02-24,IV,Systemic
+P0497,Docetaxel,Chemo,2019-03-27,2019-08-22,IV,Systemic
+P0498,Docetaxel,Chemo,2018-06-27,2019-02-12,IV,Systemic
+P0499,Pembrolizumab,IO Mono,2017-03-16,2017-10-29,IV,Systemic
+P0500,Pembrolizumab,IO Mono,2018-11-13,2019-02-19,IV,Systemic
+P0500,Docetaxel,Chemo,2019-03-06,2019-05-29,IV,Systemic
